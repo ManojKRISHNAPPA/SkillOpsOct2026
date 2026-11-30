@@ -1,0 +1,28 @@
+pipeline{
+  agent any
+
+  stages{
+    stage('test'){
+      steps{
+        sh '''
+
+          echo "Hello"
+        '''
+      }
+
+      steps{
+        sh '''
+
+          echo "bye"
+        '''
+      }
+      steps{
+        sh '''
+
+          echo "this is from feature/test-1"
+        '''
+      }
+      
+    }
+  }
+}
